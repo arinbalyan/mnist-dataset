@@ -1,0 +1,21 @@
+[project]
+name = "hawk-aero-mnist"
+version = "0.1.0"
+description = "AI-based MNIST handwritten digit classifier using PyTorch CNN with Streamlit web interface"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "torchvision",
+    "numpy",
+    "Pillow",
+    "matplotlib",
+    "seaborn",
+    "scikit-learn",
+    "streamlit",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
